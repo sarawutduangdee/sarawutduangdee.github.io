@@ -6,7 +6,7 @@ import AboutSection from './components/sections/AboutSection.vue'
 import SkillsSection from './components/sections/SkillsSection.vue'
 import ExperienceSection from './components/sections/ExperienceSection.vue'
 import ContactSection from './components/sections/ContactSection.vue'
-import avatarImg from './assets/S__56139782.jpg'
+import avatarImg from './assets/profile01.jpg'
 
 const profile = {
   name: 'Sarawut Duangdee',

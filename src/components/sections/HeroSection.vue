@@ -76,12 +76,12 @@ const roles = computed(() =>
           </div>
         </div>
         <div class="flex justify-center">
-          <div class="relative w-64 h-64 sm:w-80 sm:h-80">
-            <div class="absolute inset-0 bg-indigo-200 rounded-3xl rotate-6" />
+          <div class="relative w-56 sm:w-72 aspect-[5/7]">
+            <div class="absolute inset-0 bg-indigo-200 rounded-3xl rotate-3" />
             <img
-              :src="avatarSrc ?? 'https://lh3.googleusercontent.com/aida-public/AB6AXuDDeRYybufvMXs9DHdgmLrtoQyk9zcRBNbguSQU6CXcXHmAouOfoysQk5m3PgSs42PFxVquEUCK61cGo5PM4lFn11NtABDs8zNUtGO_cXe_tCQaYTRTWk7xNdlF9kIRzVgLMnEMN3Rb-ZXUbsUnQn1TWz6wg1_Dzn_s5zpZ52a_bsS4j9CScBcxw93VVumPaJsp_edlWahjSsIrYsxPgvCV36tlSYvBtlMN5IMBQ-v7Xa8x92eRpyXAik-AsOAZtgqfRoUu_Ge5aUs'"
+              :src="avatarSrc"
               :alt="avatarAlt ?? 'Developer Profile'"
-              class="absolute inset-0 w-full h-full object-cover rounded-3xl shadow-xl hover:rotate-0 transition-transform duration-500"
+              class="relative z-10 w-full h-full object-cover rounded-3xl shadow-xl"
             />
           </div>
         </div>
